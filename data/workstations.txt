@@ -1,0 +1,5 @@
+WS-001|CNC Milling Machine|Machining|Operational
+WS-002|Laser Cutting Station|Metal Fabrication|Operational
+WS-003|Welding Station|Metal Fabrication|Under Maintenance
+WS-004|Assembly Station|Assembly|Operational
+WS-005|Electrical Testing Station|Electrical|Operational

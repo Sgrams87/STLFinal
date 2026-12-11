@@ -1,0 +1,8 @@
+P-001|Steel Support Bracket|Metal Components|0.2|12.5
+P-002|Aluminum Housing|Metal Components|0.45|28
+P-003|Industrial Gear Assembly|Mechanical|1.5|85
+P-004|Hydraulic Valve|Mechanical|0.85|64
+P-005|Control Panel|Electrical|2.25|120
+P-006|Copper Connector|Electrical|0.1|8.75
+P-007|Steel Mounting Plate|Metal Components|0.3|18
+P-008|Conveyor Roller|Mechanical|0.65|42
